@@ -1,0 +1,5 @@
+{
+  "name": "EconAI Analyst",
+  "description": "A professional economic assistant for traders and analysts. Integrates live indicators (IBR, IPC), document analysis, and strategic recommendations.",
+  "requestFramePermissions": []
+}
